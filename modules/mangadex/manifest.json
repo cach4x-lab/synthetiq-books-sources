@@ -1,0 +1,46 @@
+{
+  "id": "cach4x-mangadex-v1",
+  "familyID": "cach4x-mangadex",
+  "name": "MangaDex (Catalogue Test)",
+  "version": "0.1.0",
+  "language": "en",
+  "contentType": "pageImages",
+  "contentRating": "safe",
+  "releaseTrack": "beta",
+  "status": "active",
+  "legacyIDs": [],
+  "contractVersion": 1,
+  "minimumAppVersion": "2.5.59",
+  "capabilities": [
+    "search",
+    "details",
+    "chapters",
+    "images"
+  ],
+  "baseURL": "https://api.mangadex.org",
+  "universalLink": "https://mangadex.org",
+  "entry": {
+    "path": "modules/mangadex/index.js",
+    "sha256": "86271ebf28c3726bfd2521dcaff62e6e2df35e5069934e1fb8e98bdcda470704"
+  },
+  "icon": {
+    "path": "modules/mangadex/icon.png",
+    "sha256": "583faaef6476e436479ee1c20841558e3b92b6ae660d40c73428186ccd3475f4"
+  },
+  "allowedHosts": [
+    "api.mangadex.org",
+    "mangadex.org",
+    "uploads.mangadex.org"
+  ],
+  "limits": {
+    "timeoutMilliseconds": 15000,
+    "maxConcurrentRequests": 1,
+    "maxResponseBytes": 1048576,
+    "maxScriptBytes": 16384,
+    "cacheTTLSeconds": 60
+  },
+  "attribution": {
+    "author": "Independent catalogue test; data from MangaDex",
+    "website": "https://mangadex.org"
+  }
+}
