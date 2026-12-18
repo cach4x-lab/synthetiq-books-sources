@@ -1,1 +1,51 @@
-{"schemaVersion":1,"generatedAt":"2026-12-18T00:00:00Z","repository":{"id":"cach4x-books-sources","name":"Custom Books Sources (Testing)","owner":"cach4x-lab","homepage":"https://github.com/cach4x-lab/synthetiq-books-sources","universalLink":"https://github.com/cach4x-lab/synthetiq-books-sources"},"modules":[{"id":"cach4x-reader-test-v1","familyID":"cach4x-reader-test","name":"Reader Test (Not Chikari)","version":"0.1.0","language":"en","contentType":"pageImages","contentRating":"safe","releaseTrack":"beta","status":"active","manifest":{"path":"modules/reader-test/manifest.json","sha256":"0e66070ec839c4e4414abecb438a023a1216ac12c3e077d19da6b4c975fe1994"},"icon":{"path":"modules/reader-test/icon.png","sha256":"d20405c17dad7914287ac16595e705e181552b367ce1c373d4cd6dda01568bac"}}]}
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-18T00:00:00Z",
+  "repository": {
+    "id": "cach4x-books-sources",
+    "name": "Custom Books Sources (Testing)",
+    "owner": "cach4x-lab",
+    "homepage": "https://github.com/cach4x-lab/synthetiq-books-sources",
+    "universalLink": "https://github.com/cach4x-lab/synthetiq-books-sources"
+  },
+  "modules": [
+    {
+      "id": "cach4x-reader-test-v1",
+      "familyID": "cach4x-reader-test",
+      "name": "Reader Test (Not Chikari)",
+      "version": "0.1.0",
+      "language": "en",
+      "contentType": "pageImages",
+      "contentRating": "safe",
+      "releaseTrack": "beta",
+      "status": "active",
+      "manifest": {
+        "path": "modules/reader-test/manifest.json",
+        "sha256": "0e66070ec839c4e4414abecb438a023a1216ac12c3e077d19da6b4c975fe1994"
+      },
+      "icon": {
+        "path": "modules/reader-test/icon.png",
+        "sha256": "d20405c17dad7914287ac16595e705e181552b367ce1c373d4cd6dda01568bac"
+      }
+    },
+    {
+      "id": "cach4x-mangadex-v1",
+      "familyID": "cach4x-mangadex",
+      "name": "MangaDex (Catalogue Test)",
+      "version": "0.1.0",
+      "language": "en",
+      "contentType": "pageImages",
+      "contentRating": "safe",
+      "releaseTrack": "beta",
+      "status": "active",
+      "manifest": {
+        "path": "modules/mangadex/manifest.json",
+        "sha256": "56f86b940ee6f16f7d405b886ce9319773367c81a57fcb3eae2dddd0892b2c65"
+      },
+      "icon": {
+        "path": "modules/mangadex/icon.png",
+        "sha256": "583faaef6476e436479ee1c20841558e3b92b6ae660d40c73428186ccd3475f4"
+      }
+    }
+  ]
+}
